@@ -12,3 +12,19 @@ Follow these steps to set up the Django App on your local machine:
    ```bash
    git clone https://github.com/sidharthcp28/django-app.git
    cd django-app
+
+2. Create and activate a virtual environment:
+   python -m venv venv
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+3. Install dependencies:
+   pip install -r requirements.txt
+
+4. Apply migrations:
+   python manage.py migrate
+
+5. Run the development server:
+   python manage.py runserver
+
+
+
